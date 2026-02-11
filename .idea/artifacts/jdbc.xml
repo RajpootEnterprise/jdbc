@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact name="jdbc">
+    <output-path>$PROJECT_DIR$/out/artifacts/jdbc</output-path>
+    <root id="root">
+      <element id="module-output" name="jdbc" />
+    </root>
+  </artifact>
+</component>

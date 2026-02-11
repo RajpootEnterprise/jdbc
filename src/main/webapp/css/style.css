@@ -1,0 +1,44 @@
+/* Smooth section appearance */
+.op {
+  margin-top: 20px;
+  padding: 20px;
+  border: 2px solid #dee2e6;
+  border-radius: 6px;
+  background: #fff;
+  animation: fadeIn 0.25s ease-in-out;
+}
+
+/* Error box spacing */
+#errorBox {
+  margin-bottom: 15px;
+}
+
+/* Table inputs look tighter */
+table input.form-control {
+  padding: 4px 6px;
+  font-size: 0.9rem;
+}
+
+/* Active tab enhancement */
+.nav-tabs .nav-link.active {
+  font-weight: 600;
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #0d6efd;
+}
+
+/* Subtle hover */
+button:hover {
+  opacity: 0.95;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
